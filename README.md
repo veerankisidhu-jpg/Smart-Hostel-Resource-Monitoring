@@ -1,4 +1,7 @@
 # Smart-Hostel-Resource-Monitoring
+Name:V.Siva Sambhavi
+Roll number:N26V01A0389
+section:05 
 # Smart Hostel Resource Monitoring System
 
 ## Project Description
